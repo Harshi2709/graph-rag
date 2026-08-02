@@ -1,0 +1,56 @@
+In Maneka Gandhi v. Union of India, the Supreme Court held that the right
+to life and personal liberty under Article 21 must be read together with
+Article 14 and Article 19. This judgment expanded the earlier narrow
+interpretation given in A.K. Gopalan v. State of Madras. The Court
+established the doctrine that any procedure depriving a person of liberty
+must be fair, just, and reasonable. This case was later cited extensively
+in Justice K.S. Puttaswamy v. Union of India, which recognized the right
+to privacy as part of Article 21.
+
+The reasoning in A.K. Gopalan v. State of Madras had earlier held that
+Articles 14, 19, and 21 operated independently of one another, and that a
+law affecting personal liberty needed to satisfy only the requirements of
+Article 21. That narrow view stood for nearly three decades before it was
+set aside.
+
+A separate line of reasoning developed around the amending power of
+Parliament. In Kesavananda Bharati v. State of Kerala, a thirteen-judge
+bench held that Parliament could not use its amending power under Article
+368 to alter the basic structure of the Constitution. Fundamental rights,
+including those guaranteed under Article 21, were held to form part of
+that basic structure. Two years later, Parliament enacted the Forty-
+Second Amendment Act, which sought to curtail the scope of judicial
+review and expand its own amending power, partly in response to this
+ruling.
+
+Several provisions of that amendment did not survive judicial scrutiny.
+In Minerva Mills v. Union of India, the Court struck down clauses that had
+attempted to place constitutional amendments beyond the reach of judicial
+review, holding that limited government and the power of review were
+themselves part of the basic structure first identified in the Kesavananda
+matter. The bench in this case did not disturb the earlier holding on
+personal liberty; it confined itself to the question of amending power.
+
+Justice K.S. Puttaswamy v. Union of India, decided by a nine-judge bench,
+drew heavily on the earlier expansion of Article 21. The Court held that
+privacy was intrinsic to life and personal liberty, and it declined to
+follow the narrower reading that had once prevailed in A.K. Gopalan v.
+State of Madras. In doing so, the bench distinguished rather than
+overruled several intervening decisions that had touched on privacy in
+narrower contexts, noting that those cases had not directly addressed the
+scope of Article 21 as a whole.
+
+Not every subsequent case adopted this expansive approach without
+qualification. In one later matter concerning preventive detention, the
+Court declined to extend the Puttaswamy reasoning, holding that
+procedural safeguards under Article 22 raised distinct questions not
+governed by the privacy ruling. The bench in that matter made clear that
+it was not departing from Puttaswamy, only that Puttaswamy did not control
+the specific facts before it.
+
+The Forty-Fourth Amendment Act, enacted after the period covered by the
+Minerva Mills litigation, restored certain safeguards that the earlier
+amendment had removed, including protections tied to Article 21 during a
+proclamation of emergency. Commentators have noted that this amendment can
+be read as a legislative acknowledgment of the direction the Court had
+already taken in Maneka Gandhi v. Union of India.
